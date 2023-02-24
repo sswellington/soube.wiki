@@ -38,15 +38,6 @@ Todas estas matérias, possui suas correções e estabelecimento de nota.
 ### CONCLUSÃO
 Um potencial de incentivar ao estudo e a preparação de estudantes que pretendem prestar um vestibular, avaliação e demais áreas que serão implementadas. 
 
-
-#### Futuras implementação:
-* Criar a opção de cadastro;
-* Criar um perfil do aluno;
-* Criar ranking;
-* Realizar uma competição interna com o sistema de pontuação;
-* Identificar dificuldades do aluno;
-* Estabelecer áreas de estudos de acordo com o perfil do estudante.
-
 Portanto tem o objetivo de ter uma competitividade interna com o sistema de pontuação, sendo que cada indivíduo terá sua pontuação única baseada em suas notas nos simulados, podendo tornar seus pontos público. Logo existe a possibilidade de estabelecer um ranking e também incentivar ao aluno estudar as matérias que ele possui dificuldade, ou no vestibular que ele deseja cursar.  
 
 --- 

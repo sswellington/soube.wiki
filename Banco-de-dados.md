@@ -1,0 +1,5 @@
+Normalização
+
+Modelo Relacional
+
+SQL
